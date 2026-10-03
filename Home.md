@@ -1,4 +1,4 @@
-# ClinicConnect Wiki
+# 🏥ClinicConnect Wiki
 
 ClinicConnect is a full-stack, role-based clinic and hospital management platform built for Indian healthcare workflows. It covers the patient journey from clinic discovery and appointment booking through OPD queue, consultation, prescription, billing and follow-up.
 
